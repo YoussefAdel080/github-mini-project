@@ -14,4 +14,6 @@ The most challenging step was understanding the difference between a branch and 
 
 ## Student B
 
-_to be written by Student B in Issue #4_
+I learned how to work on a branch and open a pull request instead of pushing straight to main.
+The easiest step was editing the file and committing it on my own branch.
+The most challenging step was keeping my branch updated with main while my teammate was merging his work.
