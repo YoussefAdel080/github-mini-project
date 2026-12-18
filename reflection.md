@@ -6,7 +6,9 @@ Short reflection on what we learned about GitHub (5-6 lines in total, 3 from eac
 
 ## Student A
 
-_to be written by Student A in Issue #4_
+I learned that GitHub keeps every change as a commit, so the team can see who changed what and why.
+The easiest step was creating the repository and editing a file with the web editor.
+The most challenging step was understanding the difference between a branch and the main branch.
 
 ---
 
