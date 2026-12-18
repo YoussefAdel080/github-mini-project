@@ -9,13 +9,17 @@ A short idea for using a cloud storage service to make course materials easier t
 
 ## 1. Problem
 
-_To be written by Student A in Issue #1._
+Course materials are currently spread across email attachments, messaging groups and personal drives. Students often miss files or use outdated versions, and instructors have to send the same files again and again. This wastes time and causes confusion, especially near exams.
 
 ---
 
 ## 2. Proposed idea
 
-_To be written by Student A in Issue #1._
+- Create one shared cloud folder for each course
+- Instructors upload slides, lab sheets and announcements in one place
+- Students open the latest files from any device
+- Files are organised by week and topic
+- Access is limited to students enrolled in the course
 
 ---
 
