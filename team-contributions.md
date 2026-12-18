@@ -6,11 +6,9 @@ This file records who did what in the project. Each student fills in only their 
 
 ## Student A
 
-- **Name / display name:** Youssef Adel
-- **GitHub username:** YoussefAdel080
-- **Contributions:**  the problem statement and proposed idea (Issue #1)
-  - Reviewed Student my teammate's Pull Requests and left feedback
-  - Filled in my contributions and reflection (Issues #3 and #4)
+- **Name / display name:** _to be filled by Student A_
+- **GitHub username:** _to be filled by Student A_
+- **Contributions:** _to be filled by Student A_
 
 ---
 
