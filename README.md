@@ -21,13 +21,17 @@ _To be written by Student A in Issue #1._
 
 ## 3. Target users
 
-_To be written by Student B in Issue #2._
+- Students taking the course, who need the lecture slides, lab files and past material in one place.
+- Course instructors and teaching assistants, who publish and update those materials each week.
+- Students who join late or repeat the module, who need the older material they missed.
 
 ---
 
 ## 4. Benefits
 
-_To be written by Student B in Issue #2._
+- One shared link for every file, so nothing gets lost in chat groups or email threads.
+- Everyone works from the latest version instead of several copies with different names.
+- Reachable from any device, on campus or at home, with no USB drive to carry around.
 
 ---
 
